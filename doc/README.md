@@ -8,6 +8,7 @@
 
 | 我想知道 | 去哪读 |
 |---|---|
+| 当前执行状态与接续位置 | [../PROGRESS.md](../PROGRESS.md) |
 | 怎么安装、怎么用、六个工具是什么 | [../README.md](../README.md)（英文）／[../README-zh.md](../README-zh.md)（中文） |
 | 仓库里有哪些文档、该读哪一份 | 本文件 |
 | 工程、安全与交付边界；改动的验证方式 | [../AGENTS.md](../AGENTS.md) |
@@ -17,7 +18,7 @@
 | 难逆转决策的刻碑 | [决策档案/README.md](./决策档案/README.md) |
 | 上游版本影响评估等来源与历史记录 | [references/](./references/) |
 
-根 `PROGRESS.md`（当前执行状态）：**无** —— 本项目无独立执行状态正文；当前状态以 `README.md`、`AGENTS.md` 与 Git 历史为准。
+当前状态与接续位置只更新根 [PROGRESS.md](../PROGRESS.md)，不从 `doc/references/` 的历史记录倒推现状。
 
 ## 分层约定
 

@@ -3,8 +3,8 @@
 ## 文件职责与阅读顺序
 
 - 本文件只记录 Pi 扩展长期工程、安全和交付边界；工具清单、安装和配置以 `README.md` 与当前注册实现为准。
-- 修改前依次读取 `README.md` / `README-zh.md`、`package.json`、目标源码和测试，不把本文件中的示例当作完整 API 清单。
-- `doc/README.md` 是文档导航入口；文档正文分布见其表格，`doc/决策档案/` 存放难逆转决策，`doc/references/` 只放来源与历史材料。根 `PROGRESS.md` 不存在，当前执行状态以 `README.md`、本文件与 Git 历史为准。
+- 修改前依次读取 `README.md` / `README-zh.md`、`PROGRESS.md`、`doc/README.md`、`package.json`、目标源码和测试，不把本文件中的示例当作完整 API 清单。
+- `doc/README.md` 是文档导航入口；文档正文分布见其表格，`PROGRESS.md` 是当前执行状态与接续位置的唯一正文，`doc/决策档案/` 存放难逆转决策，`doc/references/` 只放来源与历史材料。
 
 ## 项目边界
 
