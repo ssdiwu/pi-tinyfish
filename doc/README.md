@@ -17,7 +17,7 @@
 | 难逆转决策的刻碑 | [决策档案/README.md](./决策档案/README.md) |
 | 上游版本影响评估等来源与历史记录 | [references/](./references/) |
 
-根 `PLAN.md`（当前执行状态）：**无** —— 本项目无独立执行状态正文；当前状态以 `README.md`、`AGENTS.md` 与 Git 历史为准。
+根 `PROGRESS.md`（当前执行状态）：**无** —— 本项目无独立执行状态正文；当前状态以 `README.md`、`AGENTS.md` 与 Git 历史为准。
 
 ## 分层约定
 
