@@ -41,7 +41,9 @@ The shared `renderCollapsibleMarkdown` helper in `../render.ts` implements the d
 | `tinyfish_agent_run` | `✅ Agent completed (87 events)` (event count from `details.eventCount`); `isPartial` shows `⏳ Running…` |
 | `tinyfish_run_get` | `📋 Run abc123 — COMPLETED` (status from `details.status`) |
 | `tinyfish_run_list` | `📜 20 runs` (count from `details.count`) |
-| `tinyfish_run_cancel` | `🚫 Run abc123 cancelled` (no expand needed — terminal state) |
+| `tinyfish_run_cancel` | `🚫 Run abc123 cancelled` when the read-back reports `CANCELLED`; otherwise `⚠️ Run abc123 not confirmed cancelled — service reports RUNNING` (no expand needed either way) |
+
+The cancel tool only sends a `DELETE` request; it is not proof that the run stopped. `tinyfish_run_cancel` therefore reads the run back with `getRun` and reports what the service says: `details.cancelled` is `true` only for a `CANCELLED` read-back, and stays `false` with the observed `details.status` (or `details.error` when the read-back fails) otherwise.
 
 ## When NOT to use `renderResult`
 
