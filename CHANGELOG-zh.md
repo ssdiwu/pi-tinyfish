@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+- 开发与验证基线对齐到 Pi 1.8.0；`peerDependencies` 按 Pi 官方约定声明为 `"*"`，不限制宿主版本。
+
 ## [0.2.3] - 2026-11-25
 
 ### Changed

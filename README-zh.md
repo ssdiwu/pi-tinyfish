@@ -4,6 +4,8 @@
 
 为 **pi** 提供的 TinyFish Web Agent 工具——搜索、抓取和目标驱动的浏览器自动化。
 
+开发与验证基线为 Pi 1.8.0；宿主 Pi 版本由 `peerDependencies` 声明。
+
 ## 工具
 
 | 工具 | API | 说明 |

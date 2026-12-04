@@ -4,6 +4,8 @@ English · [简体中文](./README-zh.md)
 
 TinyFish Web Agent tools for **pi** — search, fetch, and goal-driven browser automation.
 
+Developed and verified against Pi 1.8.0; the host Pi range is declared in `peerDependencies`.
+
 ## Tools
 
 | Tool | API | Description |
