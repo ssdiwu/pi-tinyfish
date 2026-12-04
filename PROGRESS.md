@@ -4,7 +4,7 @@
 
 ## 当前状态（2026-12-04）
 
-**版本**：`0.2.5` 已定版，待打标签与发布（`2026-12-04`，`tinyfish_run_cancel` 取消请求后回读远端运行状态，只有服务确认 `CANCELLED` 才提示已取消）；`package.json` 与中英两份 CHANGELOG 一致。上一版本 `0.2.4` 已发布于 `2026-12-04`（开发与验证基线对齐 Pi `1.8.0`，`peerDependencies` 按 Pi 官方约定声明为 `"*"`）。
+**版本**：`0.2.5` 已发布（tag `v0.2.5`，`2026-12-04`，`tinyfish_run_cancel` 取消请求后回读远端运行状态，只有服务确认 `CANCELLED` 才提示已取消）；`package.json` 与中英两份 CHANGELOG 一致，npm 现网最新版本为 `0.2.5`。上一版本 `0.2.4` 已发布于 `2026-12-04`（开发与验证基线对齐 Pi `1.8.0`，`peerDependencies` 按 Pi 官方约定声明为 `"*"`）。
 
 **已落地**：6 个同步工具（`tinyfish_search`、`tinyfish_fetch`、`tinyfish_agent_run`、`tinyfish_run_get`、`tinyfish_run_list`、`tinyfish_run_cancel`）、`/tinyfish-login` 与 `/tinyfish-status` 命令、三层结果模型（`content` / `details` / `renderResult`）及中英双语文档。
 
